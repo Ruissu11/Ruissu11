@@ -27,18 +27,6 @@
   <img src="./assets/es/sobre-mi.svg" alt="Sobre mí: Fullstack Developer en CorAll D&amp;R. Enfoque: web, móvil y backend. Formación: Ingeniería de Sistemas Computacionales, UPN. Idiomas: español (nativo) e inglés (B1–B2). Ubicación: Trujillo, Perú. Disponible para freelance, colaboraciones y ofertas de empleo. Aprendiendo AWS e IA y LLMs." width="500" />
 </picture>
 
-<p><img src="./assets/es/h-contact.svg" alt="Contacto" /></p>
-
-<p align="left">
-  <a href="mailto:luisfernandohume@outlook.com"><img src="https://img.shields.io/badge/Correo-18181B?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0iI0ZGRkZGRiIgZD0iTTIgNS41QTEuNSAxLjUgMCAwIDEgMy41IDRoMTdBMS41IDEuNSAwIDAgMSAyMiA1LjV2LjRsLTEwIDYuNkwyIDUuOXpNMiA4LjNsMTAgNi42IDEwLTYuNnYxMC4yYTEuNSAxLjUgMCAwIDEtMS41IDEuNWgtMTdBMS41IDEuNSAwIDAgMSAyIDE4LjV6Ii8%2BPC9zdmc%2B" alt="Correo: luisfernandohume@outlook.com" /></a>
-  <!-- pendiente: LinkedIn
-  <a href="https://www.linkedin.com/in/{{LINKEDIN}}"><img src="https://img.shields.io/badge/LinkedIn-18181B?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0iI0ZGRkZGRiIgZD0iTTIwLjQ1IDIwLjQ1aC0zLjU2di01LjU3YzAtMS4zMy0uMDItMy4wNC0xLjg1LTMuMDQtMS44NSAwLTIuMTQgMS40NS0yLjE0IDIuOTR2NS42N0g5LjM1VjloMy40MXYxLjU2aC4wNWMuNDgtLjkgMS42NC0xLjg1IDMuMzctMS44NSAzLjYgMCA0LjI3IDIuMzcgNC4yNyA1LjQ2djYuMjh6TTUuMzQgNy40M2EyLjA2IDIuMDYgMCAxIDEgMC00LjEzIDIuMDYgMi4wNiAwIDAgMSAwIDQuMTN6TTcuMTIgMjAuNDVIMy41NlY5aDMuNTZ2MTEuNDV6TTIyLjIyIDBIMS43N0MuNzkgMCAwIC43NyAwIDEuNzN2MjAuNTRDMCAyMy4yMy43OSAyNCAxLjc3IDI0aDIwLjQ1Yy45OCAwIDEuNzgtLjc3IDEuNzgtMS43M1YxLjczQzI0IC43NyAyMy4yIDAgMjIuMjIgMHoiLz48L3N2Zz4%3D" alt="LinkedIn" /></a>
-  -->
-  <!-- pendiente: Portafolio
-  <a href="{{URL_PORTAFOLIO}}"><img src="https://img.shields.io/badge/Portafolio-18181B?style=for-the-badge&logo=googlechrome&logoColor=FFFFFF" alt="Portafolio" /></a>
-  -->
-</p>
-
 <br clear="right" />
 
 <p align="center"><img src="./assets/es/h-skills.svg" alt="Habilidades" /></p>

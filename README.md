@@ -27,18 +27,6 @@
   <img src="./assets/en/sobre-mi.svg" alt="About me: Fullstack Developer at CorAll D&amp;R. Focus: web, mobile and backend. Education: Computer Systems Engineering, UPN. Languages: Spanish (native) and English (B1–B2). Location: Trujillo, Peru. Open to freelance, collaborations and job opportunities. Learning AWS and AI &amp; LLMs." />
 </picture>
 
-<p><img src="./assets/en/h-contact.svg" alt="Contact" /></p>
-
-<p align="left">
-  <a href="mailto:luisfernandohume@outlook.com"><img src="https://img.shields.io/badge/Email-18181B?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0iI0ZGRkZGRiIgZD0iTTIgNS41QTEuNSAxLjUgMCAwIDEgMy41IDRoMTdBMS41IDEuNSAwIDAgMSAyMiA1LjV2LjRsLTEwIDYuNkwyIDUuOXpNMiA4LjNsMTAgNi42IDEwLTYuNnYxMC4yYTEuNSAxLjUgMCAwIDEtMS41IDEuNWgtMTdBMS41IDEuNSAwIDAgMSAyIDE4LjV6Ii8%2BPC9zdmc%2B" alt="Email: luisfernandohume@outlook.com" /></a>
-  <!-- pending: LinkedIn
-  <a href="https://www.linkedin.com/in/{{LINKEDIN}}"><img src="https://img.shields.io/badge/LinkedIn-18181B?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0iI0ZGRkZGRiIgZD0iTTIwLjQ1IDIwLjQ1aC0zLjU2di01LjU3YzAtMS4zMy0uMDItMy4wNC0xLjg1LTMuMDQtMS44NSAwLTIuMTQgMS40NS0yLjE0IDIuOTR2NS42N0g5LjM1VjloMy40MXYxLjU2aC4wNWMuNDgtLjkgMS42NC0xLjg1IDMuMzctMS44NSAzLjYgMCA0LjI3IDIuMzcgNC4yNyA1LjQ2djYuMjh6TTUuMzQgNy40M2EyLjA2IDIuMDYgMCAxIDEgMC00LjEzIDIuMDYgMi4wNiAwIDAgMSAwIDQuMTN6TTcuMTIgMjAuNDVIMy41NlY5aDMuNTZ2MTEuNDV6TTIyLjIyIDBIMS43N0MuNzkgMCAwIC43NyAwIDEuNzN2MjAuNTRDMCAyMy4yMy43OSAyNCAxLjc3IDI0aDIwLjQ1Yy45OCAwIDEuNzgtLjc3IDEuNzgtMS43M1YxLjczQzI0IC43NyAyMy4yIDAgMjIuMjIgMHoiLz48L3N2Zz4%3D" alt="LinkedIn" /></a>
-  -->
-  <!-- pending: Portfolio
-  <a href="{{PORTFOLIO_URL}}"><img src="https://img.shields.io/badge/Portfolio-18181B?style=for-the-badge&logo=googlechrome&logoColor=FFFFFF" alt="Portfolio" /></a>
-  -->
-</p>
-
 <br clear="right" />
 
 <p align="center"><img src="./assets/en/h-skills.svg" alt="Skills" /></p>
